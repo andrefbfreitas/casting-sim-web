@@ -1,2 +1,2 @@
 # casting-sim-web
-Casting Simulator Web Version by Decode
+Casting Simulator Web Version by Belloli Engenharia
